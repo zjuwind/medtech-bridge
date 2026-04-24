@@ -1,0 +1,49 @@
+{
+  "name": "medtech-bridge",
+  "version": "0.1.0",
+  "description": "AI驱动的微创外科器械智能营销系统",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "mcp:wechat": "node src/mcp-servers/wechat-mp/index.js",
+    "engine:content": "node src/engines/content/index.js",
+    "engine:lead": "node src/engines/lead/index.js",
+    "engine:followup": "node src/engines/followup/index.js",
+    "engine:analytics": "node src/engines/analytics/index.js",
+    "test": "node --test",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "medical-device",
+    "marketing",
+    "ai",
+    "wechat",
+    "crm",
+    "automation"
+  ],
+  "author": "Ryan Wang <zjuwind@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zjuwind/medtech-bridge.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "axios": "^1.6.7",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.3",
+    "openai": "^4.28.0",
+    "pg": "^8.11.3",
+    "sqlite3": "^5.1.7",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "nodemon": "^3.1.0"
+  }
+}
